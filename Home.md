@@ -66,3 +66,4 @@ public class test {
 - như bên trên được hiểu là trả về view nằm trong trong thư mục `catagory` và file `test.jsp`.
 
 - để có thể run hoặc debug được project làm như sau: `Run As` or `Debug As` -> `Java Aplication` trên trình duyệt local: `http://localhost:8080/test`
+- Như thế là đã có thể chạy được 1 project đơn giản và trả về 1 view rồi, đơn giản đúng không.
