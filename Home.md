@@ -1,4 +1,6 @@
 # Tao project SpringBoot
+2021-04-25 23:19:45 PhucVM
+
 `Đây là hướng dẫn mà khi ai đọc cũng có hiểu và làm theo nên xin ai đọc đừng cười. Trân trọng`
 
 vào trang: https://start.spring.io/ để tạo project SpringBoot.
@@ -61,4 +63,6 @@ public class test {
 	}
 }
 ```
-- như bên trên được hiểu là trả về view nằm trong trong thư mục `catagory` và file `test.jsp`
+- như bên trên được hiểu là trả về view nằm trong trong thư mục `catagory` và file `test.jsp`.
+
+- để có thể run hoặc debug được project làm như sau: `Run As` or `Debug As` -> `Java Aplication` trên trình duyệt local: `http://localhost:8080/test`
